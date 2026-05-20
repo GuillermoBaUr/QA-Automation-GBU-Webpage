@@ -1,0 +1,23 @@
+{
+  "name": "qa-automation-gbu-webpage",
+  "version": "1.0.0",
+  "description": "This repository features an automated end-to-end testing pipeline developed in TypeScript using Playwright to ensure the performance and integrity of my personal portfolio. It demonstrates modern QA practices, including multi-browser validation, dynamic element handling, and visual regression testing.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GuillermoBaUr/QA-Automation-GBU-Webpage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GuillermoBaUr/QA-Automation-GBU-Webpage/issues"
+  },
+  "homepage": "https://github.com/GuillermoBaUr/QA-Automation-GBU-Webpage#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
